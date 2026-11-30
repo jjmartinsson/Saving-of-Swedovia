@@ -117,10 +117,9 @@ Dilemmas = adapted versions of the survey dilemmas. Four missions (uppdrag): Pol
 
 Companion PDF to the educator guide: "Fördjupningsmaterial Saving of Swedovia" / "In-depth material". Parts: 1 About the principles, 2 The ten principles, 3 Ethical directives, 4 The profile and Swedish citizens, 5 The principles dilemma by dilemma, back page. Source: Joel's docs SOS_Principer_20261126 + Kodningsschema_Principer_20261126 (all "ÄNDRAS I SPELET" changes treated as done). Built with scratchpad `build_princ.py` (PLANG=sv|en) from `princ_content_sv.json` / `princ_content_en.json`. On the website since 2026-11-27: Education guide card has an "Also available / Finns också" row (`.sos-indepth`) linking `downloads/saving-of-swedovia-in-depth-material.pdf` (EN) and `downloads/saving-of-swedovia-fordjupningsmaterial.pdf` (SV); upload both into One.com `downloads/` at go-live. If the in-depth PDFs are rebuilt, copy them to these paths again.
 
-**Open questions Joel will come back to (do not resolve on your own; remind him):**
-- Furudalen (all missions): if the player sent 0, does keeping 0 in the follow-up count Loyalty again, or does the follow-up not count at all? What if the player raises the number after the news? (Text now: follow-up does not count for Responsibility.)
-- Police, first dilemma: if the main decision counted as e.g. both Safety and Responsibility and the player keeps the distribution, does only Safety count again? (Text now: "main decision's principle counts again, except Responsibility".)
+**Open question Joel will come back to (do not resolve on your own; remind him):**
 - Rescue, animals: when the player withdraws, is the principle set aside for all remaining animal groups or one? Is the first run "risk-free" or "almost risk-free"? (Text now: principle for the animals left behind; first run risk-free.)
+Answered 2026-11-30: Furudalen keep = main decision's principle counts again, also for a player who sent 0 (Loyalty again); Police first dilemma keep = main decision counts again with all its principles (incl. Responsibility). Earlier evacuation in politics "Admit the mistake" was an evacuation ORDER (evakueringsorder). Use "skytten"/"the shooter" consistently.
 Answered 2026-11-27: title "Vem ska bäras ut först genom skottlinjen?"; rescue first dilemma 3 units to Djurgården with no other pattern = no principle (intended); healthcare rescue-chief asymmetry intended; cordoned zones requested by police AND rescue services.
 
 ## Guide symbols
