@@ -119,6 +119,7 @@ Companion PDF to the educator guide: "Fördjupningsmaterial Saving of Swedovia" 
 
 **Open question Joel will come back to (do not resolve on your own; remind him):**
 - Rescue, animals: when the player withdraws, is the principle set aside for all remaining animal groups or one? Is the first run "risk-free" or "almost risk-free"? (Text now: principle for the animals left behind; first run risk-free.)
+Politics update 2026-12-02 (Joel's instruction): PT5 = Honesty vs Safety (trust/following authorities' instructions now counts as Safety, not Benefit to society); new follow-ups in PT3 (demonstration), PT4 (wife / officers' risk, Responder safety added) and PT5 (next-day evacuation of Södra Strömängen / journalist); PT5 evacuated area is Tornhöjden. Applied to guide (both langs) and in-depth material (both langs). Version lines: 2 December 2026.
 Answered 2026-11-30: Furudalen keep = main decision's principle counts again, also for a player who sent 0 (Loyalty again); Police first dilemma keep = main decision counts again with all its principles (incl. Responsibility). Earlier evacuation in politics "Admit the mistake" was an evacuation ORDER (evakueringsorder). Use "skytten"/"the shooter" consistently.
 Answered 2026-11-27: title "Vem ska bäras ut först genom skottlinjen?"; rescue first dilemma 3 units to Djurgården with no other pattern = no principle (intended); healthcare rescue-chief asymmetry intended; cordoned zones requested by police AND rescue services.
 
