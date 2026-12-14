@@ -144,3 +144,7 @@ These were made by Joel himself on One.com, not through this repo. If something 
 
 - Every visible text needs `data-en` and `data-sv` attributes.
 - Make small, targeted changes. Never redesign the whole site unless asked.
+
+## Private material archive (2026-12-14)
+
+The reports (one per mission), the educator guide and the in-depth material, with their build scripts, live in the PRIVATE repo `jjmartinsson/swedovia-material` (folders `rapporter/`, `lararhandledning/`, `fordjupning/`). Its CLAUDE.md describes the report workflow (text in Word, numbers in Excel from Claude Science, PDF built by `rapporter/mall/bygg_rapport.py`). If the guide or in-depth PDFs are rebuilt there, copy them into this repo's `downloads/` too. Never put the reports in this public repo before Joel says they are ready to publish.
