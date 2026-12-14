@@ -29,7 +29,7 @@
     <meta name="robots" content="index, follow">
     <meta name="google-site-verification" content="d3yPcQcrVs0xIo2dH055kTz5W8nP0IK_MBkobrfxz1A">
 
-    <link rel="stylesheet" href="css/style.css?v=37">
+    <link rel="stylesheet" href="css/style.css?v=38">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Spectral:ital@1&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -42,7 +42,7 @@
         <div class="nav-inner">
             <a href="#home" class="nav-logo">Saving of Swedovia</a>
             <ul class="nav-links" id="navLinks">
-                <li><a href="#play" data-en="Play" data-sv="Spela">Play</a></li>
+                <li><a href="/game" data-en="Play" data-sv="Spela">Play</a></li>
                 <li><a href="#about" data-en="About" data-sv="Om spelet">About</a></li>
                 <li><a href="#education" data-en="Education" data-sv="Utbildning">Education</a></li>
                 <li><a href="#research" data-en="Research &amp; Data" data-sv="Forskning &amp; data">Research &amp; Data</a></li>
@@ -89,26 +89,6 @@
             </div>
         </div>
     </header>
-
-    <!-- ===== THE GAME ===== -->
-    <section id="play" class="section section-dark sos-play">
-        <div class="container">
-            <h2 class="section-heading light" data-en="Play Saving of Swedovia" data-sv="Spela Saving of Swedovia">Play Saving of Swedovia</h2>
-
-            <!-- The game itself lives on its own page (/game) on One.com. Do not embed it here. -->
-            <a href="/game" class="sos-game-frame sos-game-launch">
-                <span class="sos-game-launch-inner">
-                    <span class="sos-game-playicon">
-                        <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                    </span>
-                    <span class="sos-game-launch-title" data-en="Start the game" data-sv="Starta spelet">Start the game</span>
-                    <span class="sos-game-launch-sub" data-en="The game opens on its own page" data-sv="Spelet öppnas på en egen sida">The game opens on its own page</span>
-                </span>
-            </a>
-
-            <p class="sos-play-note" data-en="Before you start, you get information about the research and choose whether to take part." data-sv="Innan du börjar får du veta mer om forskningen och bestämmer själv om du vill vara med.">Before you start, you get information about the research and choose whether to take part.</p>
-        </div>
-    </section>
 
     <!-- ===== ABOUT ===== -->
     <section id="about" class="section">
@@ -244,6 +224,18 @@
                         <p class="sos-loop-small" data-en="The game also builds on the survey results: what Swedish citizens thought should be done is part of the game." data-sv="Enkätresultaten finns också med: det som svenska medborgare tyckte borde göras är inbyggt i spelet.">The game also builds on the survey results: what Swedish citizens thought should be done is part of the game.</p>
                         <a href="/game" class="sos-process-link" data-en="Play the game →" data-sv="Börja spela →">Play the game →</a>
                     </div>
+                </div>
+            </div>
+            <!-- Invitation to play: the game is on its own page (/game) -->
+            <div class="sos-invite">
+                <img class="sos-invite-img" src="images/cast-ethos.webp" alt="Professor Ethos" loading="lazy">
+                <div class="sos-invite-text">
+                    <h3 data-en="Professor Ethos is waiting for you" data-sv="Professor Ethos väntar på dig">Professor Ethos is waiting for you</h3>
+                    <p data-en="Join VERITAS as an ethical adviser and help Swedovia through the wildfire. Free to play, no sign-up." data-sv="Bli etisk rådgivare på VERITAS och hjälp staden Swedovia genom skogsbranden. Gratis att spela och ingen inloggning.">Join VERITAS as an ethical adviser and help Swedovia through the wildfire. Free to play, no sign-up.</p>
+                    <a href="/game" class="sos-hero-play sos-invite-btn">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                        <span data-en="Play Saving of Swedovia" data-sv="Spela Saving of Swedovia">Play Saving of Swedovia</span>
+                    </a>
                 </div>
             </div>
         </div>
@@ -589,7 +581,7 @@
                 <div class="footer-col">
                     <h4 data-en="Sections" data-sv="Innehåll">Sections</h4>
                     <ul>
-                        <li><a href="#play" data-en="Play" data-sv="Spela">Play</a></li>
+                        <li><a href="/game" data-en="Play" data-sv="Spela">Play</a></li>
                         <li><a href="#about" data-en="About" data-sv="Om spelet">About</a></li>
                         <li><a href="#education" data-en="Education" data-sv="Utbildning">Education</a></li>
                         <li><a href="#research" data-en="Research &amp; Data" data-sv="Forskning &amp; data">Research &amp; Data</a></li>
