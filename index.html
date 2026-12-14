@@ -29,7 +29,7 @@
     <meta name="robots" content="index, follow">
     <meta name="google-site-verification" content="d3yPcQcrVs0xIo2dH055kTz5W8nP0IK_MBkobrfxz1A">
 
-    <link rel="stylesheet" href="css/style.css?v=36">
+    <link rel="stylesheet" href="css/style.css?v=37">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Spectral:ital@1&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -79,10 +79,10 @@
                 </div>
             </div>
             <div class="sos-hero-game">
-                <a href="#play" class="sos-hero-screen" aria-label="Play Saving of Swedovia">
+                <a href="/game" class="sos-hero-screen" aria-label="Play Saving of Swedovia">
                     <img src="images/cover-title.webp?v=4" alt="The characters of Saving of Swedovia in front of a burning house, an ambulance helicopter and a car crash">
                 </a>
-                <a href="#play" class="sos-hero-play">
+                <a href="/game" class="sos-hero-play">
                     <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                     <span data-en="Play Saving of Swedovia" data-sv="Spela Saving of Swedovia">Play Saving of Swedovia</span>
                 </a>
@@ -95,16 +95,16 @@
         <div class="container">
             <h2 class="section-heading light" data-en="Play Saving of Swedovia" data-sv="Spela Saving of Swedovia">Play Saving of Swedovia</h2>
 
-            <!-- STAGE 2: replace this placeholder with the real game iframe (src="/build/index.html") -->
-            <div class="sos-game-frame">
-                <div class="sos-game-placeholder">
-                    <div class="sos-game-playicon">
+            <!-- The game itself lives on its own page (/game) on One.com. Do not embed it here. -->
+            <a href="/game" class="sos-game-frame sos-game-launch">
+                <span class="sos-game-launch-inner">
+                    <span class="sos-game-playicon">
                         <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                    </div>
-                    <p class="sos-game-placeholder-title" data-en="The game will appear here" data-sv="Här visas spelet">The game will appear here</p>
-                    <p class="sos-placeholder-note" data-en="Placeholder on the test page" data-sv="Platshållare på testsidan">Placeholder on the test page</p>
-                </div>
-            </div>
+                    </span>
+                    <span class="sos-game-launch-title" data-en="Start the game" data-sv="Starta spelet">Start the game</span>
+                    <span class="sos-game-launch-sub" data-en="The game opens on its own page" data-sv="Spelet öppnas på en egen sida">The game opens on its own page</span>
+                </span>
+            </a>
 
             <p class="sos-play-note" data-en="Before you start, you get information about the research and choose whether to take part." data-sv="Innan du börjar får du veta mer om forskningen och bestämmer själv om du vill vara med.">Before you start, you get information about the research and choose whether to take part.</p>
         </div>
@@ -242,7 +242,7 @@
                         <span class="sos-shot-kicker" data-en="Into the game" data-sv="Vidare till spelet">Into the game</span>
                         <p data-en="The scenarios were built into Saving of Swedovia. The game was playtested and then released to the public in 2027, free for everyone to play." data-sv="Scenarierna byggdes in i Saving of Swedovia. Efter speltester släpptes spelet för allmänheten 2027, gratis för alla.">The scenarios were built into Saving of Swedovia. The game was playtested and then released to the public in 2027, free for everyone to play.</p>
                         <p class="sos-loop-small" data-en="The game also builds on the survey results: what Swedish citizens thought should be done is part of the game." data-sv="Enkätresultaten finns också med: det som svenska medborgare tyckte borde göras är inbyggt i spelet.">The game also builds on the survey results: what Swedish citizens thought should be done is part of the game.</p>
-                        <a href="#play" class="sos-process-link" data-en="Play the game →" data-sv="Börja spela →">Play the game →</a>
+                        <a href="/game" class="sos-process-link" data-en="Play the game →" data-sv="Börja spela →">Play the game →</a>
                     </div>
                 </div>
             </div>
@@ -344,38 +344,22 @@
                 <div class="sos-data-text">
                     <h3 data-en="The data explorer" data-sv="Datautforskaren">The data explorer</h3>
                     <p data-en="See how players have chosen in the game's dilemmas. Filter by age, gender, town size and occupation, and compare two groups side by side." data-sv="Se hur spelarna har valt i dilemmana. Filtrera på ålder, kön, ortsstorlek och yrke. Jämför sedan två grupper sida vid sida.">See how players have chosen in the game's dilemmas. Filter by age, gender, town size and occupation, and compare two groups side by side.</p>
-                    <!-- STAGE 2: point this button to /graphs -->
-                    <a href="#data" class="sos-data-btn">
+                    <!-- The data explorer lives on its own page (/graphs) on One.com. -->
+                    <a href="/graphs" class="sos-data-btn">
                         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
                         <span data-en="Explore the data in the data explorer" data-sv="Öppna datautforskaren">Explore the data in the data explorer</span>
                     </a>
                 </div>
                 <div class="sos-data-visual">
-                    <!-- STAGE 2: remove the example note and point the link to /graphs -->
-                    <div class="sos-chart">
-                        <div class="sos-chart-head">
-                            <span class="sos-chart-q" data-en="Car crash: who should be operated on first?" data-sv="Bilolyckan: vem ska opereras först?">Car crash: who should be operated on first?</span>
-                            <span class="sos-chart-legend">
-                                <span class="sos-key sos-key--a" data-en="Healthcare" data-sv="Hälso- och sjukvård">Healthcare</span>
-                                <span class="sos-key sos-key--b" data-en="Citizens" data-sv="Medborgare">Citizens</span>
-                            </span>
-                        </div>
-                        <p class="sos-chart-ctx" data-en="Two drivers are injured in a car crash. One was drunk and caused the crash, and has the higher risk of permanent injury. There is only one surgical team." data-sv="Två förare har skadats i en bilolycka. Den ena körde rattfull, orsakade olyckan och löper störst risk för bestående skador. Det finns bara ett operationsteam.">Two drivers are injured in a car crash. One was drunk and caused the crash, and has the higher risk of permanent injury. There is only one surgical team.</p>
-                        <div class="sos-bars">
-                            <div class="sos-bar-row">
-                                <span class="sos-bar-label" data-en="The driver who caused the crash (higher risk)" data-sv="Föraren som orsakade olyckan (högre risk)">The driver who caused the crash (higher risk)</span>
-                                <span class="sos-bar-pair"><span class="sos-bar sos-bar--a" style="width:65%">65%</span><span class="sos-bar sos-bar--b" style="width:35%">35%</span></span>
-                            </div>
-                            <div class="sos-bar-row">
-                                <span class="sos-bar-label" data-en="The driver who was hit (lower risk)" data-sv="Föraren som blev påkörd (lägre risk)">The driver who was hit (lower risk)</span>
-                                <span class="sos-bar-pair"><span class="sos-bar sos-bar--a" style="width:35%">35%</span><span class="sos-bar sos-bar--b" style="width:65%">65%</span></span>
-                            </div>
-                        </div>
-                        <div class="sos-chart-foot">
-                            <span class="sos-placeholder-note sos-placeholder-note--dark" data-en="Example – not real data" data-sv="Exempel – inte verkliga data">Example – not real data</span>
-                            <a href="#data" class="sos-chart-link" data-en="Try it yourself in the data explorer →" data-sv="Prova själv i datautforskaren →">Try it yourself in the data explorer →</a>
-                        </div>
-                    </div>
+                    <a href="/graphs" class="sos-explore-card">
+                        <span class="sos-explore-title" data-en="How the data explorer works" data-sv="Så fungerar datautforskaren">How the data explorer works</span>
+                        <ol class="sos-explore-steps">
+                            <li data-en="Choose a dilemma" data-sv="Välj ett dilemma">Choose a dilemma</li>
+                            <li data-en="Filter by age, gender, town size or occupation" data-sv="Filtrera på ålder, kön, ortsstorlek eller yrke">Filter by age, gender, town size or occupation</li>
+                            <li data-en="Compare two groups side by side" data-sv="Jämför två grupper sida vid sida">Compare two groups side by side</li>
+                        </ol>
+                        <span class="sos-chart-link" data-en="Open the data explorer →" data-sv="Öppna datautforskaren →">Open the data explorer →</span>
+                    </a>
                 </div>
             </div>
         </div>
