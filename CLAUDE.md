@@ -139,6 +139,10 @@ These were made by Joel himself on One.com, not through this repo. If something 
   - **If `/graphs` stops working after this edit**, likely causes: a character other than the number was changed or deleted (e.g. the `;`), or the file was saved with a different name or in the wrong folder. Compare with the original line exactly: `const minimumEntiries = 2;` (note the misspelling "Entiries", which is correct and must stay).
   - Note: this limit only hides charts on the page; the backend API (`/api/v1/charts/...`) still sends every answer line. Changing that would need Henrik.
 
+## Licence for the game (2026-12-16, Joel's decision)
+
+The game is free to use for non-commercial purposes under **CC BY-NC-ND 4.0** (no modifications). Stated briefly in the Education workshop box with a link to the Creative Commons deed page (EN deed.en, SV deed.sv), followed by one contact line (questions, thoughts or ideas for collaboration → Joel). Joel's email appears only once in that box. Joel owns the trademark "Saving of Swedovia" and the game falls under the teachers' exception (lärarundantaget), according to Joel. The guide and in-depth material are still CC BY-NC 4.0.
+
 ## Content conventions
 
 - Whenever `css/style.css` or `js/main.js` changes, bump the `?v=N` number on their links in `index.html` (otherwise browsers show the new page with old cached styles and it looks broken).
