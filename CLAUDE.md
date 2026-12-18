@@ -10,7 +10,7 @@ The owner (Joel Martinsson, PI) has no coding experience. Explain things in plai
 
 ## The game, the database and the graphs — NEVER TOUCH
 
-These exist only on One.com (not in this repo) and were built by Henrik Nilsson:
+These exist only on One.com (not in this repo). The website pages, backend and graphs were built by Henrik Nilsson; the GAME itself (`build/`, its code, scoring, principles and citizen agreement) is coded by Ronja Henriksson (lead developer). Questions about how the game works or counts things go to Ronja, not Henrik (Joel, 2026-12-18):
 
 | One.com path | What it is |
 |---|---|
@@ -141,7 +141,7 @@ These were made by Joel himself on One.com, not through this repo. If something 
 
 ## Licence for the game (2026-12-16, Joel's decision)
 
-The game is free to use for non-commercial purposes under **CC BY-NC-ND 4.0** (no modifications). Placement (2026-12-16): (1) the About paragraph on who may use the game ("free to use for non-commercial purposes, for example in teaching and training, under the licence CC BY-NC-ND 4.0"), (2) the footer bottom row ("© Saving of Swedovia · The game: CC BY-NC-ND 4.0 · Educator guide and in-depth material: CC BY-NC 4.0"; the old "2025–2027" and LNU/BTH links were removed, the universities are already in the footer's Institutions column). Licence names link to the Creative Commons deed pages (EN deed.en, SV deed.sv); no explanation of what the licence means. The Education workshop box ends with one contact line only (questions, thoughts or ideas for collaboration → Joel; email once). Suggested to Joel: Henrik could add a licence line on the game's start screen. Joel owns the trademark "Saving of Swedovia" and the game falls under the teachers' exception (lärarundantaget), according to Joel. The guide and in-depth material are still CC BY-NC 4.0.
+The game is free to use for non-commercial purposes under **CC BY-NC-ND 4.0** (no modifications). Placement (2026-12-16): (1) the About paragraph on who may use the game ("free to use for non-commercial purposes, for example in teaching and training, under the licence CC BY-NC-ND 4.0"), (2) the footer bottom row ("© Saving of Swedovia · The game: CC BY-NC-ND 4.0 · Educator guide and in-depth material: CC BY-NC 4.0"; the old "2025–2027" and LNU/BTH links were removed, the universities are already in the footer's Institutions column). Licence names link to the Creative Commons deed pages (EN deed.en, SV deed.sv); no explanation of what the licence means. The Education workshop box ends with one contact line only (questions, thoughts or ideas for collaboration → Joel; email once). Suggested to Joel: Ronja (the game's coder) could add a licence line on the game's start screen. Joel owns the trademark "Saving of Swedovia" and the game falls under the teachers' exception (lärarundantaget), according to Joel. The guide and in-depth material are still CC BY-NC 4.0.
 
 ## Content conventions
 
