@@ -122,6 +122,8 @@ Politics update 2026-12-02 (Joel's instruction): PT5 = Honesty vs Safety (trust/
 Answered 2026-11-30: Furudalen keep = main decision's principle counts again, also for a player who sent 0 (Loyalty again); Police first dilemma keep = main decision counts again with all its principles (incl. Responsibility). Earlier evacuation in politics "Admit the mistake" was an evacuation ORDER (evakueringsorder). Use "skytten"/"the shooter" consistently.
 Answered 2026-11-27: title "Vem ska bäras ut först genom skottlinjen?"; rescue first dilemma 3 units to Djurgården with no other pattern = no principle (intended); healthcare rescue-chief asymmetry intended; cordoned zones requested by police AND rescue services.
 
+Agreement with the public (2026-12-18): the in-depth material now explains how the game counts both the principles and agreement with the public (part 4 rules + a "Compared with the public" box per dilemma, data in the private repo `fordjupning/public_agreement.json`, source Joel's `SOS_medborgaroverensstammelse_kodning`). The guide's survey rows are filled from `Siffror_lararhandledning.xlsx` (n per dilemma, most common distribution, helicopter combination). Term: "allmänheten" / "the public" (= a representative sample of the Swedish public, survey autumn 2026), not "svenska medborgare"/"citizens". Numbers must match between the guide, the in-depth material and the game.
+
 ## Guide symbols
 
 The educator guide now uses the game's real mission pins and principle icons (sent by Joel 2026-11-25). The Ansvar/Responsibility handshake icon was cut from a screenshot; ask Joel for the original file.
